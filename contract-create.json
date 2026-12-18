@@ -1,0 +1,67 @@
+{
+  "_comment": "Sample data for Commodity Contract Management - Create. Dropdown values are placeholders: replace with options that exist in your dev data.",
+  "purchaseFlatPrice": {
+    "contractType": "Purchase",
+    "dropdowns": {
+      "Class": "Coffee Vendor Purchase Contract",
+      "Pricing": "FLAT PRICE",
+      "Counterparty": "ABC Coffee Supplier (ACS-001) - ACS-001 (ACS-001)",
+      "Invoice Currency": "<currency>",
+      "Price Currency / UOM": "<currency / uom>",
+      "Season": "<season>",
+      "Tax Structure": "<tax structure>",
+      "Trader": "<trader>",
+      "INCO Terms": "<inco term>",
+      "Weight Terms": "<weight term>",
+      "Arbitration": "<arbitration>"
+    },
+    "textFields": {
+      "CP Ref. 1": "AUTO-CP-001",
+      "Place": "Bengaluru",
+      "Remarks": "Created by Playwright",
+      "Internal Remarks": "Automation run"
+    },
+    "products": [
+      {
+        "Product": "<product>",
+        "Units": "10",
+        "Packing": "<packing>",
+        "Qty.": "600",
+        "UOM": "<uom>",
+        "Price": "250",
+        "detail": {
+          "Target Type": "<target type>",
+          "Position Month": "<position month>",
+          "Quality": "Grade A"
+        }
+      }
+    ]
+  },
+  "salesPtbf": {
+    "contractType": "Sales",
+    "dropdowns": {
+      "Class": "Coffee Local Sales",
+      "Pricing": "PTBF",
+      "Counterparty": "ABC Coffee Supplier (ACS-001) - ACS-001 (ACS-001)"
+    },
+    "textFields": {
+      "Remarks": "Sales PTBF smoke"
+    },
+    "products": [
+      {
+        "Product": "<product>",
+        "Units": "5",
+        "Packing": "<packing>",
+        "Qty.": "300",
+        "UOM": "<uom>",
+        "Price": "260"
+      }
+    ]
+  },
+  "listAssertions": {
+    "knownRows": [
+      { "contractNo": "PO-1230", "type": "Purchase", "pricing": "FLAT PRICE", "status": "Pending" },
+      { "contractNo": "SO-0244", "type": "Sales", "pricing": "PTBF", "status": "Approved" }
+    ]
+  }
+}
